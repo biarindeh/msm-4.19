@@ -24,5 +24,4 @@
 
 #include "mi8953/common/common.dtsi"
 #include "mi8953/daisy/daisy.dtsi"
-
 };
